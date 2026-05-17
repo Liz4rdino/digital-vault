@@ -1,0 +1,13 @@
+# Configurações Locais e Credenciais
+config.php
+
+# Ficheiros de Log Locais
+*.log
+
+# Pastas de ambiente ou IDE
+.vscode/
+.idea/
+
+# Ficheiros do Sistema Operativo
+.DS_Store
+Thumbs.db
